@@ -12,6 +12,7 @@ DRIVERS := ili9881d raspberrypi/gpiomem
 .PHONY: all install clean
 
 all install clean:
-	@for driver in $(DRIVERS); do \
+	@set -e; \
+	for driver in $(DRIVERS); do \
 		$(MAKE) -C "$$driver" "$@" KERNEL_VERSION="$(KERNEL_VERSION)"; \
 	done
