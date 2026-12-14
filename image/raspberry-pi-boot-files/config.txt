@@ -29,8 +29,6 @@ hdmi_ignore_cec_init=1
 # Hotplug for debugging device
 hdmi_force_hotplug=1
 
-# Apply hardware overlay
-dtoverlay=reTerminal-DM
 # Use this over otg_mode=1, Allows for keyboard control inside U-Boot/Grub
 dtoverlay=dwc2,dr_mode=host
 
@@ -46,8 +44,11 @@ dtparam=spi=on
 dtoverlay=upstream-pi4
 
 # Enable DRM VC4 V3D driver with 256Mb CMA for RPi4
-dtoverlay=vc4-kms-v3d-pi4,cma-256
+dtoverlay=vc4-kms-v3d,cma-256
 max_framebuffers=2
+
+# Apply hardware overlay
+dtoverlay=reTerminal-DM
 
 # Reset filters, apply to all
 [all]
