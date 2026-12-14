@@ -26,7 +26,7 @@ Support status:
 | USB                   | Yes       | [USB](#usb)                                     |
 | HDMI output           | Yes       | [HDMI output](#hdmi-output)                     |
 | Audio and microphones | Untested  | [Audio and microphones](#audio-and-microphones) |
-| Real-time clock       | Untested  | [Real-time clock](#real-time-clock)             |
+| Real-time clock       | Partial   | [Real-time clock](#real-time-clock)             |
 | RS-485                | Untested  |                                                 |
 | Accelerometer         | Untested  |                                                 |
 | CAN bus               | Untested  |                                                 |
@@ -141,6 +141,7 @@ echo 0 > /sys/class/leds/usr-buzzer/brightness
 ### Real-Time Clock
 
 - RTC: NXP PCF8563W
+- Implementation: Uses the mainline Linux kernel RTC driver, [Seeed Studio's changes are not implemented yet](https://github.com/stakewa/reterminal-dm-base-bootc-fedora/issues/21)
 - Function: Maintains wall-clock time when the system is powered off
 - Note: Still prone to drift, device should use NTP as main source of truth
 
