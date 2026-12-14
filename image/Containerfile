@@ -142,6 +142,13 @@ WORKDIR /
 
 
 #-------------------------------------------
+# Packages
+#-------------------------------------------
+
+# Install NetworkManager-wifi for Wi-Fi Support
+RUN dnf -y install NetworkManager-wifi
+
+#-------------------------------------------
 # Systemd services
 #-------------------------------------------
 # Copy the filetree folder to temp folder
