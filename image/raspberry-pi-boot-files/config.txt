@@ -50,5 +50,8 @@ max_framebuffers=2
 # Apply hardware overlay
 dtoverlay=reTerminal-DM
 
+# Enable external antenna
+dtparam=ant2
+
 # Reset filters, apply to all
 [all]
